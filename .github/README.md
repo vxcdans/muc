@@ -210,8 +210,8 @@ source ~/.bashrc
 #### 2. Clone Repository & Prepare Configuration
 
 ```bash
-git clone https://github.com/AshokShau/TgMusicBot.git
-cd TgMusicBot
+git clone https://github.com/vxcdans/muc.git
+cd muc
 cp sample.env .env
 nano .env
 ```
